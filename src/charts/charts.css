@@ -1,0 +1,144 @@
+.chart-wrap {
+  width: 100%;
+  font-family: var(--font);
+}
+.chart-empty {
+  margin: 0;
+  padding: 24px 0;
+  color: var(--ink-soft);
+  font-size: var(--step-0);
+}
+.chart-note {
+  margin: 0 0 6px;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+.chart-kpi {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 4px 0 8px;
+}
+.chart-kpi-number {
+  font-size: var(--step-4);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.chart-kpi-label {
+  color: var(--ink-soft);
+  font-size: var(--step-0);
+}
+/* Dark tooltip (dashboard-design): the exact value large, what it is muted beside it. */
+.chart-tooltip {
+  background: var(--ink);
+  color: var(--sheet);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  max-width: 280px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.18);
+}
+.chart-tooltip-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+  overflow-wrap: anywhere;
+}
+.chart-tooltip-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.chart-tooltip-value {
+  font-size: 15px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.chart-tooltip-label {
+  opacity: 0.75;
+}
+.chart-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex: none;
+}
+.chart-table-scroll {
+  max-height: 320px;
+  overflow: auto;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-control);
+}
+.chart-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--step-0);
+  color: var(--ink);
+}
+.chart-table th,
+.chart-table td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.chart-table th {
+  position: sticky;
+  top: 0;
+  background: var(--sheet);
+  color: var(--ink-soft);
+  font-weight: 700;
+  border-bottom: 1px solid var(--rule);
+}
+.chart-table .chart-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Heatmap: a grid of two groupings, one hue light to dark. */
+.heatmap-scroll {
+  overflow-x: auto;
+}
+.heatmap {
+  border-collapse: separate;
+  border-spacing: 3px;
+  font-size: 12px;
+  color: var(--ink);
+}
+.heatmap th {
+  font-weight: 600;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  padding: 2px 6px;
+}
+.heatmap thead th {
+  text-align: center;
+}
+.heatmap tbody th {
+  text-align: right;
+}
+.heatmap td {
+  min-width: 44px;
+  height: 30px;
+  border-radius: 6px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.heatmap td.is-empty {
+  outline: 1px dashed var(--rule);
+  outline-offset: -1px;
+}
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+.heatmap-ramp {
+  width: 96px;
+  height: 8px;
+  border-radius: 4px;
+}

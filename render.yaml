@@ -1,0 +1,18 @@
+# Render blueprint: one free web service that serves the website and the AI server together.
+services:
+  - type: web
+    name: canva-for-data
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false # paste your key in the Render dashboard; it is never stored in the code
+      - key: CLAUDE_MODEL
+        value: claude-opus-5-5
+      - key: AI_DAILY_LIMIT
+        value: "300"
+      - key: AI_PER_VISITOR_LIMIT
+        value: "40"
